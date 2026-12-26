@@ -308,7 +308,7 @@
 
         // Tracklist Data
         const tracks = [
-            'Blue Pill', 'Money In The Way', 'Okay', 'Upper Hand',
+            'Blue Pill (Clean)', 'Wrist Taker ft. 007Murc', 'Slide Onna Opp ft. Baby Shooter', 'Okay (Clean) ft. 007Murc', 'May Not Approve (Clean)', 'Pimple Poppin\' ft. 007Murc', 'Scrape The Bottom', 'Effort', 'On Today ft. YBB YO & Circlesmall Juli', 'Wish That I Knew ft. Lilly B', 'Unmute The Microphone', 'Upper Hand (Clean)', 'Money In The Way (Clean)', 'On And On ft. Riche$', 'Moving Too Fast', 'Pull Over ft. Riche$', 'Blue Pill', 'Money In The Way', 'Okay', 'Upper Hand',
             'Easy Peezy Lemon Squeezy', 'May Not Approve', 'Lit', 'Collosal Cap',
             'Thinking Bout You', 'Already Mine', 'Can\'t Touch This', 'Loyalty',
             'Breaker 1 9', 'About It', 'Dolphin', 'Gifted', 'Stepping',
@@ -318,7 +318,7 @@
         // Official Spotify links (via BandLab distribution). Clicking a song
         // plays it through Spotify, so every play counts as a paid spin.
         const spotifyLinks = {
-        "Upper Hand": "https://open.spotify.com/track/0n2YbMbeDHOvWyuPUo3snz",
+        "Blue Pill (Clean)": "https://open.spotify.com/album/4j6PxpVvt1yGwlRjJv5upA", "Wrist Taker ft. 007Murc": "https://open.spotify.com/album/3Hxai4IMAQ7v7nOB6R09Lh", "Slide Onna Opp ft. Baby Shooter": "https://open.spotify.com/album/7vBxqEQ4qXgsvXVYr964fI", "Okay (Clean) ft. 007Murc": "https://open.spotify.com/album/3TTNTuw8LiHavpUF2ciyrw", "May Not Approve (Clean)": "https://open.spotify.com/album/2FLXKG2u8JTm3sBFKgwbnl", "Pimple Poppin' ft. 007Murc": "https://open.spotify.com/album/227B11mXDGVoZvimWm4rzq", "Scrape The Bottom": "https://open.spotify.com/album/0hFX27Rzabi5CmKJYgtLas", "Effort": "https://open.spotify.com/album/6H4UdZSIZ82UnG8TpcP7ty", "On Today ft. YBB YO & Circlesmall Juli": "https://open.spotify.com/album/0RCp6wNqSRmfhclY3KsYvd", "Wish That I Knew ft. Lilly B": "https://open.spotify.com/album/0DkhnL4WONU7fmggufAnnz", "Unmute The Microphone": "https://open.spotify.com/album/1uNO1I4Nb0S2dq8dM0kGNk", "Upper Hand (Clean)": "https://open.spotify.com/album/21vYT3RxgVFyHRA7eo4t1S", "Money In The Way (Clean)": "https://open.spotify.com/album/5h3w2QfTwIs1bOOctPT6pG", "On And On ft. Riche$": "https://open.spotify.com/album/5cvSwJwVyZw1vP3tXryWNm", "Moving Too Fast": "https://open.spotify.com/album/62YLkA6tY5E1eVPAqhqslm", "Pull Over ft. Riche$": "https://open.spotify.com/album/4U8Ndjmpt4xfsnfZl1v1YC", "Upper Hand": "https://open.spotify.com/track/0n2YbMbeDHOvWyuPUo3snz",
         "Easy Peezy Lemon Squeezy": "https://open.spotify.com/track/2pGJSFzWp5Uhggite9wZYw",
         "May Not Approve": "https://open.spotify.com/track/4OMcGaEhy9yr3zvhpE1eEm",
         "Lit": "https://open.spotify.com/track/2Aktabv9j4mZo01zyrSpXC",
@@ -343,8 +343,8 @@
 };
 
         function embedUrl(trackUrl) {
-            const id = trackUrl.split('/track/')[1].split('?')[0];
-            return 'https://open.spotify.com/embed/track/' + id + '?utm_source=generator&theme=0';
+            const parts = trackUrl.split('/'); const id = parts[4].split('?')[0];
+            return 'https://open.spotify.com/embed/' + parts[3] + '/' + id + '?utm_source=generator&theme=0';
         }
 
         
